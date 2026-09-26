@@ -1,3 +1,8 @@
+[![LIVE DEMO](https://img.shields.io/badge/▶_LIVE_DEMO-verified_working-00d4aa?style=for-the-badge&logo=vercel&logoColor=white)](https://sourabh7300.github.io/CICD-web-app/pipeline-dashboard.html)
+
+**⚙️ CI/CD Pipeline Dashboard** — ✅ verified live (2026-09-26): returns HTTP 200, fully functional.
+
+---
 # ⚙️ CI/CD Web App — Pipeline Dashboard
 
 > Builds, stages and deployments — your pipeline, traced end to end in one dashboard.
